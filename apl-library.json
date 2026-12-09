@@ -1,21 +1,21 @@
 {
-  "name": "dagster_gcp",
-  "package": "dagster-gcp",
-  "version": "1.0.1",
-  "title": "مكتبة dagster_gcp — مكتبة dagster_gcp للغة APL للغة APL",
-  "description": "مكتبة dagster_gcp للغة APL. كلمات عربية للغة APL تلف حزمة dagster_gcp.",
-  "entry": "dagster_gcp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dagster-gcp",
-    "google-api-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dagster_gcp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dagster_gcp"
+ "name": "dagster_gcp",
+ "package": "dagster-gcp",
+ "version": "1.0.1",
+ "title": "مكتبة dagster_gcp للغة APL",
+ "description": "مكتبة dagster_gcp للغة APL. كلمات عربية للغة APL تلف حزمة dagster_gcp.",
+ "entry": "dagster_gcp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dagster-gcp",
+  "google-api-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dagster_gcp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dagster_gcp"
 }
