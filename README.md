@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة dagster_gcp للغة APL
 
 مكتبة dagster_gcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dagster_gcp`.
